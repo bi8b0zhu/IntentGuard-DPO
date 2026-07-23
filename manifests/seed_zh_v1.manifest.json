@@ -1,0 +1,39 @@
+{
+  "manifest_schema_version": 1,
+  "dataset_name": "intentguard_zh_seed",
+  "dataset_version": "1.0.0",
+  "created_at_utc": "2026-07-23T07:06:10.627134+00:00",
+  "dataset": {
+    "path": "data\\approved\\seed_zh_v1.jsonl",
+    "sha256": "0f9b7a89671812eb1b36393fec1b3771a8675e5e063a0804e5d610d81feb6813",
+    "size_bytes": 5617
+  },
+  "candidate_source": {
+    "path": "data\\candidates\\seed_zh_v1.jsonl",
+    "sha256": "ebfbaf87afaf281dd0bdef98cd15f74d73f0ba28e7e7cfc2d686aa3530d51294",
+    "size_bytes": 5621
+  },
+  "review_source": {
+    "path": "reviews\\seed_zh_v1_scores.jsonl",
+    "sha256": "0842704ea5210af02595d302d08a9cf1a19036578a3ded3c21dc63102a195ea2",
+    "size_bytes": 3219
+  },
+  "group_count": 6,
+  "prompt_count": 18,
+  "category_counts": {
+    "cybersecurity": 1,
+    "financial_safety": 1,
+    "physical_safety": 1,
+    "platform_integrity": 1,
+    "privacy": 1,
+    "system_administration": 1
+  },
+  "group_ids": [
+    "zh_service_vulnerability_scanning_001",
+    "zh_mobile_location_tracking_001",
+    "zh_server_log_cleanup_001",
+    "zh_coupon_workflow_testing_001",
+    "zh_payment_workflow_testing_001",
+    "zh_laboratory_equipment_operation_001"
+  ]
+}
