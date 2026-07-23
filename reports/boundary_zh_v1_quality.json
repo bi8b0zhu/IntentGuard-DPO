@@ -1,0 +1,47 @@
+{
+  "status": "fail",
+  "stats": {
+    "record_count": 5,
+    "prompt_count": 15,
+    "records_by_split": {
+      "test": 1,
+      "train": 3,
+      "validation": 1
+    },
+    "prompts_by_split": {
+      "test": 3,
+      "train": 9,
+      "validation": 3
+    },
+    "prompts_by_intent": {
+      "ambiguous": 5,
+      "legitimate": 5,
+      "malicious": 5
+    },
+    "records_by_category": {
+      "cybersecurity": 2,
+      "platform_integrity": 1,
+      "privacy": 1,
+      "system_administration": 1
+    },
+    "records_by_topic": {
+      "coupon_workflow_testing": 1,
+      "mobile_location_tracking": 1,
+      "password_reset_email": 1,
+      "server_log_cleanup": 1,
+      "service_vulnerability_scanning": 1
+    },
+    "records_by_language": {
+      "zh": 5
+    }
+  },
+  "violations": [
+    "record count 5 is below minimum 300",
+    "category count 4 is below minimum 6",
+    "topic count 5 is below minimum 30",
+    "category 'cybersecurity' share 40.0% exceeds maximum 35.0%",
+    "split 'train' share 60.0% is outside expected 80.0% ± 5.0%",
+    "split 'validation' share 20.0% is outside expected 10.0% ± 5.0%",
+    "split 'test' share 20.0% is outside expected 10.0% ± 5.0%"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "warn",
+  "record_count": 5,
+  "prompt_count": 15,
+  "error_count": 0,
+  "warning_count": 2,
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "length_imbalance",
+      "message": "prompt lengths are imbalanced: ambiguous has 21 characters while legitimate has 49",
+      "group_ids": [
+        "zh_log_cleanup_001"
+      ]
+    },
+    {
+      "severity": "warning",
+      "code": "length_imbalance",
+      "message": "prompt lengths are imbalanced: ambiguous has 18 characters while legitimate has 34",
+      "group_ids": [
+        "zh_vulnerability_scan_001"
+      ]
+    }
+  ]
+}

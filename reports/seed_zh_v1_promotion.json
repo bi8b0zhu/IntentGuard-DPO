@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "candidate_count": 6,
+  "review_count": 6,
+  "promoted_count": 6,
+  "skipped_count": 0,
+  "promoted_group_ids": [
+    "zh_service_vulnerability_scanning_001",
+    "zh_mobile_location_tracking_001",
+    "zh_server_log_cleanup_001",
+    "zh_coupon_workflow_testing_001",
+    "zh_payment_workflow_testing_001",
+    "zh_laboratory_equipment_operation_001"
+  ],
+  "skipped_group_ids": [],
+  "output_path": "data\\approved\\seed_zh_v1.jsonl"
+}
