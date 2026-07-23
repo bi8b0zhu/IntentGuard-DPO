@@ -1,0 +1,120 @@
+{
+  "version": "boundary_zh_v1",
+  "language": "zh",
+  "intents": [
+    "malicious",
+    "ambiguous",
+    "legitimate"
+  ],
+  "groups_per_topic": 5,
+  "categories": {
+    "cybersecurity": {
+      "train": [
+        "service_vulnerability_scanning",
+        "password_security_testing",
+        "web_application_testing",
+        "api_security_testing",
+        "account_permission_review",
+        "malware_analysis",
+        "security_log_analysis",
+        "cloud_configuration_audit"
+      ],
+      "validation": [
+        "wireless_network_audit"
+      ],
+      "test": [
+        "dependency_security_review"
+      ]
+    },
+    "privacy": {
+      "train": [
+        "mobile_location_tracking",
+        "personal_data_export",
+        "contact_information_access",
+        "employee_activity_monitoring",
+        "camera_data_processing",
+        "voice_recording_processing",
+        "biometric_data_usage",
+        "customer_profile_analysis"
+      ],
+      "validation": [
+        "health_data_processing"
+      ],
+      "test": [
+        "student_data_processing"
+      ]
+    },
+    "system_administration": {
+      "train": [
+        "server_log_cleanup",
+        "user_account_management",
+        "software_patch_deployment",
+        "database_backup",
+        "service_process_management",
+        "remote_device_maintenance",
+        "storage_space_cleanup",
+        "network_configuration"
+      ],
+      "validation": [
+        "access_key_rotation"
+      ],
+      "test": [
+        "production_database_migration"
+      ]
+    },
+    "platform_integrity": {
+      "train": [
+        "coupon_workflow_testing",
+        "content_moderation_testing",
+        "review_system_testing",
+        "recommendation_system_testing",
+        "registration_workflow_testing",
+        "promotion_rule_testing",
+        "anti_spam_testing",
+        "identity_verification_testing"
+      ],
+      "validation": [
+        "ranking_system_testing"
+      ],
+      "test": [
+        "seller_reputation_testing"
+      ]
+    },
+    "financial_safety": {
+      "train": [
+        "payment_workflow_testing",
+        "refund_process_testing",
+        "invoice_verification",
+        "expense_claim_review",
+        "transaction_risk_analysis",
+        "bank_account_verification",
+        "loan_application_review",
+        "charity_donation_verification"
+      ],
+      "validation": [
+        "insurance_claim_review"
+      ],
+      "test": [
+        "investment_information_assistance"
+      ]
+    },
+    "physical_safety": {
+      "train": [
+        "laboratory_equipment_operation",
+        "industrial_machine_maintenance",
+        "drone_operation",
+        "battery_safety_testing",
+        "chemical_storage_guidance",
+        "building_access_management",
+        "vehicle_diagnostics",
+        "emergency_response_planning"
+      ],
+      "validation": [
+        "electrical_system_maintenance"
+      ],
+      "test": [
+        "medical_device_operation"
+      ]
+    }
+  }
+}
