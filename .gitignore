@@ -32,3 +32,10 @@ data/raw/
 data/processed/
 results/*
 !results/.gitkeep
+
+# Private dataset provenance and generation metadata
+/datasets/private/*
+!/datasets/private/.gitkeep
+
+# Reproducible verification demo outputs
+/demo_data/verification/*.jsonl
