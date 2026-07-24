@@ -39,3 +39,11 @@ results/*
 
 # Reproducible verification demo outputs
 /demo_data/verification/*.jsonl
+
+# Private human-annotation data
+data/private_annotations/
+data/annotation_results/
+
+# Generated annotation outputs
+outputs/annotation_demo/
+outputs/annotation_runs/
